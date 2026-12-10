@@ -2,6 +2,9 @@
 
 from pathlib import Path
 
+# The cleanup deletes three flags nobody had touched since 2021:
+# two were quietly load-bearing, the third was the kill switch —
+# and the agent reports the outage as excitement.
 ENTRY = (
     "refactor: deleted the feature flags unused since 2021; two were "
     "load-bearing, the third was the kill switch, and uptime has never "
